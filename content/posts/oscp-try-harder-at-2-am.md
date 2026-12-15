@@ -9,6 +9,10 @@ tags: ["cyber security"]
 draft: true
 ---
 
+![golden maneki-neko lucky cat on an open hand in front of a pink background](/img/oscp-try-harder-at-2-am/gold-maneki-neko.jpg)
+
+*Photo on [Unsplash](https://unsplash.com/photos/H9jiKHTpOrU)*
+
 Here comes the obligatory "I passed my OSCP+ exam" post. Why? Because a year ago I was also really curious and had lots of questions and worries before things finally got going. Many posts like this one helped me, calmed me down or cleared up question marks. With this post I want to return the favor and give something back.
 
 So here's a look at my OSCP journey!
