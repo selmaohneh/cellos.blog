@@ -6,7 +6,6 @@ teaser: >-
 date: 2026-12-15T07:00:00Z
 slug: "oscp-try-harder-at-2-am"
 tags: ["cyber security"]
-draft: true
 ---
 
 ![golden maneki-neko lucky cat on an open hand in front of a pink background](/img/oscp-try-harder-at-2-am/gold-maneki-neko.jpg)
